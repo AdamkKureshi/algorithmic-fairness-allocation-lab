@@ -1,0 +1,6 @@
+__pycache__/
+.pytest_cache/
+.venv/
+P02-Private-Portfolio/
+portfolio.md
+demo-and-interview.md
